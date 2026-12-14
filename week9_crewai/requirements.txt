@@ -1,0 +1,4 @@
+crewai[litellm]>=1.15,<2
+ddgs>=9,<10
+pytest>=8
+python-dotenv>=1
