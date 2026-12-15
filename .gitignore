@@ -32,3 +32,10 @@ __pycache__/
 *.pyc
 week-08\day-02-ragas-evaluation/outputs/chroma_db/
 week-08\day-02-ragas-evaluation/outputs/mlflow.db
+
+# Week 9 virtual environment
+.venv-w9/
+
+# Week 9 generated reports
+week-09/day-01-crewai-tools/outputs/report_*.md
+week-09/day-02-crewai-tools/outputs/report_*.md
